@@ -1,0 +1,66 @@
+*{
+    background-color:grey;
+    width: auto;
+    height: auto;
+}
+.heading{
+    text-align: center;
+    color: white;
+    background-color: darkgray;
+    font-size: 30px;
+
+    
+}
+.paragraph{
+    text-align: center;
+    font-size: 20px;
+    color: white;
+    background-color: gray;
+    margin: 10px ;
+    padding: 10px;
+    border: 10px;
+    border-style: solid;
+    border-color: burlywood;
+    border-radius: 30px;
+    width: auto;
+    height: auto;
+    
+    
+
+}
+.from{
+    font-size: 20px;
+    text-align: left;
+    margin: 20px;
+    padding: 10px;
+    border: 15px;
+    border-color: burlywood;
+    border-radius: 30px;
+    border-style: solid;
+    background-color: grey;
+    color: white;
+
+   
+}
+
+.input input{
+    border-radius: 100px;
+    color:white;
+    background-color:burlywood;
+    border-style: solid;
+    border-color: black;
+    border-width: 1px;
+    height: 20px;
+    text-align: center;
+    
+}
+
+#select{
+
+    color: white;
+    height: 30px;
+    border-color: black;
+    border-radius: 20px;
+    background-color: burlywood;
+
+}
